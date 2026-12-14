@@ -213,6 +213,7 @@
     ],
     "readme": "https://github.com/iobroker-community-adapters/ioBroker.g-homa/blob/master/README.md",
     "loglevel": "info",
+    "tier": 2,
     "type": "iot-systems",
     "messagebox": true,
     "compact": true,
