@@ -2,12 +2,11 @@
   "name": "iobroker.g-homa",
   "version": "0.5.3",
   "description": "ioBroker adapter to control G-Homa WiFi plugs",
-  "author": {
-    "name": "AlCalzone",
-    "email": "d.griesel@gmx.net"
-  },
-  "contributors": [],
-  "homepage": "https://github.com/AlCalzone/ioBroker.g-homa",
+  "author": "AlCalzone <d.griesel@gmx.net>",
+  "contributors": [
+    "iobroker-community-adapters <iobroker-community-adapters@gmx.de>"
+  ],
+  "homepage": "https://github.com/iobroker-community-adapters/ioBroker.g-homa",
   "license": "MIT",
   "keywords": [
     "ioBroker",
@@ -17,7 +16,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/AlCalzone/ioBroker.g-homa"
+    "url": "git+https://github.com/iobroker-community-adapters/ioBroker.g-homa.git"
   },
   "dependencies": {
     "@iobroker/adapter-core": "^2.4.0",
@@ -57,7 +56,7 @@
     "release": "release-script"
   },
   "bugs": {
-    "url": "https://github.com/AlCalzone/ioBroker.g-homa/issues"
+    "url": "https://github.com/iobroker-community-adapters/ioBroker.g-homa/issues"
   },
   "readmeFilename": "README.md",
   "nyc": {
@@ -79,5 +78,8 @@
     ],
     "sourceMap": true,
     "instrument": true
+  },
+  "engines": {
+    "node": ">=22.19.0"
   }
 }

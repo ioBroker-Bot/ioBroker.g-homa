@@ -16,6 +16,12 @@ The inclusion of plugs has to be performed with the app for now, but will soon b
 	### __WORK IN PROGRESS__
 -->
 
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires js-controller >= 7.2.5 now
+- (copilot) Adapter requires admin >= 8.3.5 now
+- (copilot) Adapter requires Node.js >= 22.19.0 now
+
 ### 0.5.3 (2020-05-31)
 * (AlCalzone) Added more translations
 
@@ -68,6 +74,8 @@ The inclusion of plugs has to be performed with the app for now, but will soon b
 ## License
 The MIT License (MIT)
 
+
+Copyright (c) 2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2017-2020 AlCalzone <d.griesel@gmx.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
