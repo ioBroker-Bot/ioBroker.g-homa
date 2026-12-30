@@ -29,6 +29,7 @@ This adapter would not have been possible without the great work of @AlCalzone (
 	### __WORK IN PROGRESS__
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (bluefox) `setup.js` ends by itself when it is done instead of terminating the process forcibly
 
 ### 1.0.0 (2026-12-15)
